@@ -1,0 +1,30 @@
+h1{
+    background-color: yellow;
+    border: 2px solid black;
+}
+@media(Width:400px){
+    h1{
+        background-color: red;
+    }
+}
+@media(min-Width:700px){
+    h1{
+        background-color: greenyellow;
+    }
+}
+@media(max-Width:200px){
+    h1{
+        background-color:pink;
+    }
+}
+@media(min-Width:200px) and (max-width:300px){
+    h1{
+        background-color: magenta;
+    }
+}
+@media(orientation:landscape){
+    h1{
+        background-color: aqua;
+        color: brown;
+    }
+}

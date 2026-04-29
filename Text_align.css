@@ -1,0 +1,25 @@
+h1{
+    text-align: center;
+    width: 50;
+    text-decoration: red wavy underline;
+    font-family: 'Courier New',didot;
+
+}
+h2{
+    text-align: center;
+    font-weight: 700;
+    text-decoration: blue double line-through;
+    letter-spacing: 10px;
+    font-family: Impact;
+}
+p{
+    text-align: justify;
+    font-weight: bold;
+    text-decoration: pink overline;
+    line-height: 1.5;
+    font-size: 20px;
+
+}
+a{
+    text-decoration: none;
+}

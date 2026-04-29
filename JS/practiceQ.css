@@ -1,0 +1,19 @@
+.red {
+    color: red;
+}
+.blue{
+    color: blue;
+}
+div{
+    background-color: pink;
+    border:solid #000000;
+    width: 400px;
+}
+.btnStyle{
+    background-color: blue;
+    color: white;
+};
+.h1{
+    text-decoration: underline;
+    color: purple;
+}

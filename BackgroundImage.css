@@ -1,0 +1,13 @@
+div{
+    height: 400px;
+    width: 250px;
+    background-color: #7aa874;
+    margin: 10px auto;
+    background-image: url("bgimage.png");
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding-top:auto;
+    font-size:xx-large; 
+    line-height: 50px;   
+}    

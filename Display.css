@@ -1,0 +1,15 @@
+/* h1{
+   display: inline; 
+} */
+div{
+    background-color: limegreen;
+    border:2px solid black;
+    height: 200px;
+    width: 200px;
+    padding: 50px;
+    margin: 20px;
+    display: inline-block;
+}
+#third{
+    display: none;
+}
